@@ -69,7 +69,7 @@ if jenis == "kuadrat":
 
     if a == 0:
         st.error("Koefisien a tidak boleh 0 pada pertidaksamaan kuadrat. "
-                 "Ubah nilai a, atau pilih jenis Linear.")
+                "Ubah nilai a, atau pilih jenis Linear.")
         st.stop()
 
     st.latex(rf"{suku_kuadrat(a, b, c)} \;{tex(tanda)}\; {d:g}")

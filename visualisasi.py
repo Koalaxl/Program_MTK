@@ -92,7 +92,7 @@ def _tanda_daerah(ax, a, b, c, d, tanda, jenis, lim):
 
 
 def gambar_garis_bilangan(intervals, lim, jenis="linear", a=0.0, b=0.0,
-                          c=0.0, tanda=None, d=0.0):
+                        c=0.0, tanda=None, d=0.0):
     """
     Garis bilangan himpunan penyelesaian.
     Untuk semua jenis ditambah tanda + / - di atas tiap daerah,
